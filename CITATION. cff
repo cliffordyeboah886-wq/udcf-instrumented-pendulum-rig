@@ -1,10 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software or the IPCR v3.5 framework, please cite it as below."
 authors:
 - family-names: "Yeboah"
   given-names: "Clifford"
   orcid: "https://orcid.org/0009-0000-9001-2643"
-title: "Yeboah’s Law: A Geometric Framework for Mechanical Separation and Impact Mechanics"
-version: 1.0.0
-date-released: 2024-10-24
+title: "Unified Dimensionless Cutting Framework: A Reduced-Order Energy Criterion for Material Separation and Real-Time Control (v3.5)"
+version: 1.1.0
+date-released: 2026-12-07
 url: "https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig"
+keywords:
+  - Impact Mechanics
+  - Shear-Plane Geometry
+  - Critical Velocity
+  - Mechanical Separation
