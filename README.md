@@ -1,23 +1,40 @@
-# Yeboah’s Law: A Geometric Framework for Mechanical Separation
+# Yeboah’s Law: A Geometric Framework for Mechanical Separation (v3.5)
 
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1153--2555-brightgreen)](https://orcid.org/0009-0000-9001-2643)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Version](https://img.shields.io/badge/Version-3.5_Digital_Twin-blue)](https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig)
 
 ## 📌 Overview
-This repository contains the computational framework and simulation tools for **Yeboah’s Law**. This law provides a new geometric perspective on mechanical separation and impact mechanics, specifically focusing on the efficiency of cutting forces and energy distribution.
+This repository contains the finalized computational framework and simulation tools for **IPCR v3.5**, based on **Yeboah’s Law**. This version introduces a refined geometric perspective on mechanical separation, moving beyond simple contact area to a dynamic **Shear-Plane Cross-Section** analysis.
 
-## 🚀 Key Features
-- **Mathematical Modeling:** Implementation of the Yeboah Law equations.
-- **Impact Simulation:** Tools to visualize force distribution during mechanical separation.
-- **Open Science:** Fully documented code for academic and industrial verification.
+## 🚀 Key Updates in v3.5
+- **Geometric Refinement:** Replaced "Contact Area" with "Shear-Plane Cross-Section" ($A = L_e \times d$), where $L_e$ is the effective length and $d$ is the specimen thickness.
+- **Critical Velocity ($v_c$):** Introduced the mathematical threshold required to achieve successful mechanical separation.
+- **Dimensionless Separation Index ($\eta$):** Updated the governing equation to incorporate the recovery factor ($k_Y$) and the refined shear-plane area.
+
+## 📖 Governing Mathematical Framework
+
+### 1. Impact Velocity ($v$)
+Calculates the velocity at the point of impact, accounting for gravitational potential and system friction losses:
+$$v = \sqrt{\frac{2[mgL(1-\cos\theta) - 0.45]}{m}}$$
+
+### 2. Dimensionless Separation Index ($\eta$)
+Determines the efficiency of the separation. A value of $\eta \ge 1$ indicates a successful severing of the specimen:
+$$\eta = k_Y \left( \frac{mv^2}{2 \cdot d \cdot \tau_{ult} \cdot A} \right)$$
+
+### 3. Critical Velocity ($v_c$)
+The minimum velocity required for the tool to overcome the material's shear resistance:
+$$v_c = \sqrt{\frac{2 \cdot d \cdot \tau_{ult} \cdot A}{m \cdot k_Y}}$$
+
+*Where $A = L_e \cdot d$*
 
 ## 📖 Citation
 If you use this framework or the theoretical principles of Yeboah's Law in your research, please cite it as follows:
 
-> Yeboah, C. (2024). *Yeboah’s Law: A Geometric Framework for Mechanical Separation and Impact Mechanics*. Software available at: https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig
+> Yeboah, C. (2026). *Yeboah’s Law: A Geometric Framework for Mechanical Separation and Impact Mechanics (v3.5)*. Software available at: https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig
 
 ## 🛠️ Installation & Usage
-To run the simulation locally:
+To run the Digital Twin simulation locally:
 
 1. **Clone this repository:** 
    ```bash
