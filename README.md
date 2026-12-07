@@ -26,7 +26,7 @@ $$\eta = k_Y \left( \frac{mv^2}{2 \cdot d \cdot \tau_{ult} \cdot A} \right)$$
 The minimum velocity required for the tool to overcome the material's shear resistance:
 $$v_c = \sqrt{\frac{2 \cdot d \cdot \tau_{ult} \cdot A}{m \cdot k_Y}}$$
 
-*Where $A = L_e x d*
+*Where A = L_e x d*
 
 ## 📖 Citation
 If you use this framework or the theoretical principles of Yeboah's Law in your research, please cite it as follows:
