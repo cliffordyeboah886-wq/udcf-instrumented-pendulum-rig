@@ -1,11 +1,11 @@
-# Yeboah’s Law: A Geometric Framework for Mechanical Separation (v3.5)
+# Unified Dimensionless Cutting Framework (UDCF): A Geometric Framework for Mechanical Separation (v3.5)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Version](https://img.shields.io/badge/Version-3.5_Digital_Twin-blue)](https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig)
 
 ## 📌 Overview
-This repository contains the finalized computational framework and simulation tools for **IPCR v3.5**, based on **Yeboah’s Law**. This version introduces a refined geometric perspective on mechanical separation, moving beyond simple contact area to a dynamic **Shear-Plane Cross-Section** analysis.
+This repository contains the finalized computational framework and simulation tools for **IPCR v3.5**, based on **UDCF**. This version introduces a refined geometric perspective on mechanical separation, moving beyond simple contact area to a dynamic **Shear-Plane Cross-Section** analysis.
 
 ## 🚀 Key Updates in v3.5
 - **Geometric Refinement:** Replaced "Contact Area" with "Shear-Plane Cross-Section" ($A = L_e \times d$), where $L_e$ is the effective length and $d$ is the specimen thickness.
@@ -26,12 +26,12 @@ $$\eta = k_Y \left( \frac{mv^2}{2 \cdot d \cdot \tau_{ult} \cdot A} \right)$$
 The minimum velocity required for the tool to overcome the material's shear resistance:
 $$v_c = \sqrt{\frac{2 \cdot d \cdot \tau_{ult} \cdot A}{m \cdot k_Y}}$$
 
-*Where $A = L_e \cdot d$*
+*Where ($A = L_e \times d$)*
 
 ## 📖 Citation
 If you use this framework or the theoretical principles of Yeboah's Law in your research, please cite it as follows:
 
-> Yeboah, C. (2026). *Yeboah’s Law: A Geometric Framework for Mechanical Separation and Impact Mechanics (v3.5)*. Software available at: https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig
+> Yeboah, C. (2026). *UDCF IPCR: A Geometric Framework for Mechanical Separation and Impact Mechanics (v3.5)*. Software available at: https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig
 
 ## 🛠️ Installation & Usage
 To run the Digital Twin simulation locally:
