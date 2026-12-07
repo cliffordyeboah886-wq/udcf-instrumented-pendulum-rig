@@ -1,5 +1,5 @@
 # Unified Dimensionless Cutting Framework (UDCF): A Reduced-Order Energy Criterion for Dynamic Material Separation and Real-Time control   (IPCR Digital Twin v3.5)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947743.svg)](https://doi.org/10.5281/zenodo.24947743)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Version](https://img.shields.io/badge/Version-3.5_Digital_Twin-blue)](https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig)
