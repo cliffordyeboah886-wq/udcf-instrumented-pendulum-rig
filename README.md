@@ -1,4 +1,4 @@
-# Unified Dimensionless Cutting Framework (UDCF): A Geometric Framework for Mechanical Separation (IPCR Digital Twin v3.5)
+# Unified Dimensionless Cutting Framework (UDCF): A Reduced-Order Energy Criterion for Dynamic Material Separation and Real-Time control   (IPCR Digital Twin v3.5)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
