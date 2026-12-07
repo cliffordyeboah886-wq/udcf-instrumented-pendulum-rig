@@ -1,4 +1,4 @@
-# Unified Dimensionless Cutting Framework (UDCF): A Geometric Framework for Mechanical Separation (v3.5)
+# Unified Dimensionless Cutting Framework (UDCF): A Geometric Framework for Mechanical Separation (IPCR Digital Twin v3.5)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -31,7 +31,7 @@ $$v_c = \sqrt{\frac{2 \cdot d \cdot \tau_{ult} \cdot A}{m \cdot k_Y}}$$
 ## 📖 Citation
 If you use this framework or the theoretical principles of Yeboah's Law in your research, please cite it as follows:
 
-> Yeboah, C. (2026). *UDCF IPCR: A Geometric Framework for Mechanical Separation and Impact Mechanics (v3.5)*. Software available at: https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig
+> Yeboah, C. (2026). *UDCF IPCR Digital Twin: A Geometric Framework for Mechanical Separation and Impact Mechanics (v3.5)*. Software available at: https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig
 
 ## 🛠️ Installation & Usage
 To run the Digital Twin simulation locally:
