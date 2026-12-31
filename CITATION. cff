@@ -5,7 +5,7 @@ title: "UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6"
 abstract: "Single-file browser calculator that mirrors the instrumented pendulum cutting rig of the Unified Dimensionless Cutting Framework (UDCF): impact speed from the release angle, separation index, necessary speed and critical speed."
 version: "3.6"
 date-released: 2026-12-31
-doi: 10.5281/zenodo.25839510
+doi: https://doi.org/10.5281/zenodo.25839510
 authors:
   - family-names: "Yeboah"
     given-names: "Clifford"
