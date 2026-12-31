@@ -1,6 +1,6 @@
 # UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947743.svg)](https://doi.org/10.5281/zenodo.24947743)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839510.svg)](https://doi.org/10.5281/zenodo.25839510)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -62,7 +62,7 @@ Version 3.6 was tested in a simulated browser. The seven measured scenarios of T
 ## Related software
 
 - UDCF Profiler: https://doi.org/10.5281/zenodo.25172645
-- UDCF Digital Twin v4.1 PRO: https://doi.org/10.5281/zenodo.24885545
+- UDCF Digital Twin v4.2 PRO: https://doi.org/10.5281/zenodo.25797241
 
 ## Citation
 
