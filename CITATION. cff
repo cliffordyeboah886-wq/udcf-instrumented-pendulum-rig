@@ -1,15 +1,21 @@
 cff-version: 1.2.0
-message: "If you use this software or the IPCR v3.5 framework, please cite it as below."
+message: "If you use this software, please cite it as below."
+type: software
+title: "UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6"
+abstract: "Single-file browser calculator that mirrors the instrumented pendulum cutting rig of the Unified Dimensionless Cutting Framework (UDCF): impact speed from the release angle, separation index, necessary speed and critical speed."
+version: "3.6"
+date-released: 
+doi: 
 authors:
-- family-names: "Yeboah"
-  given-names: "Clifford"
-  orcid: "https://orcid.org/0009-0000-9001-2643"
-title: "Unified Dimensionless Cutting Framework: A Reduced-Order Energy Criterion for Material Separation and Real-Time Control (v3.5)"
-version: 1.1.0
-date-released: 2026-12-07
-url: "https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig"
+  - family-names: "Yeboah"
+    given-names: "Clifford"
+    orcid: "https://orcid.org/0009-0000-9001-2643"
+    affiliation: "The Yeboah Institute, Mampong-Akuapem, Ghana"
+license: MIT
+repository-code: "https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig"
 keywords:
-  - Impact Mechanics
-  - Shear-Plane Geometry
-  - Critical Velocity
-  - Mechanical Separation
+  - impact mechanics
+  - shear-plane cross-section
+  - critical speed
+  - separation index
+  - pendulum
