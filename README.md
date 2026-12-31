@@ -61,7 +61,7 @@ Version 3.6 was tested in a simulated browser. The seven measured scenarios of T
 
 ## Related software
 
-- UDCF Profiler: https://doi.org/10.5281/zenodo.25172645
+- UDCF Profiler: https://doi.org/10.5281/zenodo.25796217
 - UDCF Digital Twin v4.2 PRO: https://doi.org/10.5281/zenodo.25797241
 
 ## Citation
