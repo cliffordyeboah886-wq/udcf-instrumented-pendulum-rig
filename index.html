@@ -3,13 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IPCR v3.6 | Digital Twin</title>
+    <title>IPCR v3.6.1 | Digital Twin</title>
     
     <!-- Library versions are pinned so that the archived tool behaves the same in future. -->
     <script src="https://cdn.tailwindcss.com/3.4.16"></script>
     <script>
         window.MathJax = {
-            options: { enablePersistence: false },
             tex: {
                 inlineMath: [['\\(', '\\)']],
                 displayMath: [['$$', '$$']]
@@ -62,7 +61,7 @@
         <header class="max-w-6xl mx-auto mb-8 border-b border-slate-200 pb-6 flex flex-col md:flex-row justify-between items-end">
             <div>
                 <h1 class="text-3xl font-bold text-slate-800 tracking-tight">
-                    IPCR v3.6 <span class="text-blue-600 font-light">Digital Twin</span>
+                    IPCR v3.6.1 <span class="text-blue-600 font-light">Digital Twin</span>
                 </h1>
                 <p class="text-slate-500 italic text-sm mt-1">Instrumented Pendulum Cutting Rig | UDCF Framework</p>
             </div>
@@ -162,26 +161,13 @@
 
                         <div class="pt-3 mt-2 border-t border-slate-100">
                             <div class="flex flex-col gap-1">
-                                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-tighter">Shear-Plane Cross-Section (A = Lₑ × d)</span>
+                                <span class="keep-case text-[9px] font-bold text-slate-400">Shear-plane cross-section (A = Lₑ × d)</span>
                                 <div id="display-area" class="text-sm font-mono font-bold text-blue-600">0.000 mm²</div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="space-y-3">
-                    <div class="flex items-center justify-between px-2">
-                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Safety Interlock</span>
-                        <input type="checkbox" id="safety-lock" class="w-4 h-4 accent-blue-600">
-                    </div>
-                    <button id="btn-release" class="w-full py-4 rounded-xl font-bold bg-slate-400 text-white shadow-lg transition-all cursor-not-allowed" disabled>
-                        LOCKED
-                    </button>
-                    <button id="btn-export" class="w-full py-3 rounded-xl font-bold border-2 border-slate-200 text-slate-600 hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                        EXPORT RESEARCH DATA
-                    </button>
-                </div>
             </div>
 
             <!-- Right Column: Visuals & Results -->
@@ -190,7 +176,7 @@
                     
                     <!-- SVG Visualiser -->
                     <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex flex-col items-center justify-center min-h-[450px] relative overflow-hidden">
-                        <svg viewBox="0 0 400 400" class="w-full h-full">
+                        <svg viewBox="-60 0 520 400" class="w-full h-full" style="overflow:visible">
                             <rect x="196" y="0" width="8" height="80" fill="#e2e8f0" />
                             <circle cx="200" cy="80" r="10" fill="#1e293b" />
                             <rect x="160" y="340" width="80" height="20" fill="#475569" />
@@ -213,7 +199,7 @@
                         <div class="w-full">
                             <div class="flex justify-between items-start mb-6">
                                 <span class="text-[10px] font-bold uppercase tracking-widest opacity-60">Separation index</span>
-                                <span id="status-badge" class="text-[9px] font-bold px-2 py-1 rounded border border-slate-600 text-slate-500 uppercase">Ready</span>
+                                <span id="status-badge" class="text-[9px] keep-case font-bold px-2 py-1 rounded border border-slate-600 text-slate-500">Ready</span>
                             </div>
                             <div class="flex flex-col gap-1">
                                 <span class="text-3xl font-mono font-bold text-white/50">η =</span>
@@ -234,7 +220,7 @@
                                 <span class="text-xl font-mono font-bold"><span id="res-vnec">0.00</span> <span class="text-xs opacity-60">m/s</span></span>
                             </div>
                             <div class="flex justify-between items-center">
-                                <span class="keep-case text-[9px] opacity-50 font-bold tracking-wider">Critical speed (\(v_c\), \(\eta = 1\))</span>
+                                <span class="keep-case text-[9px] opacity-50 font-bold tracking-wider">Critical speed (\(v_{crit}\), \(\eta = 1\))</span>
                                 <span class="text-xl font-mono font-bold text-amber-400"><span id="res-vc">0.00</span> <span class="text-xs opacity-60">m/s</span></span>
                             </div>
                             <div class="flex justify-between items-center">
@@ -245,9 +231,24 @@
                     </div>
                 </div>
 
+                <!-- Controls: kept beside the animation so the release can be watched without scrolling -->
+                <div class="space-y-3 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm" id="control-panel">
+                    <div class="flex items-center justify-between px-2">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Safety Interlock</span>
+                        <input type="checkbox" id="safety-lock" class="w-4 h-4 accent-blue-600">
+                    </div>
+                    <button id="btn-release" class="w-full py-4 rounded-xl font-bold bg-slate-400 text-white shadow-lg transition-all cursor-not-allowed" disabled>
+                        LOCKED
+                    </button>
+                    <button id="btn-export" class="w-full py-3 rounded-xl font-bold border-2 border-slate-200 text-slate-600 hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        EXPORT RESEARCH DATA
+                    </button>
+                </div>
+
                 <!-- Equations -->
                 <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-8 text-center">Governing Mathematical Framework (v3.6)</h3>
+                    <h3 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-8 text-center">Governing Mathematical Framework (v3.6.1)</h3>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                         <div class="space-y-4">
                             <p class="text-[9px] text-slate-400 uppercase font-bold tracking-widest text-center">Impact Velocity</p>
@@ -262,19 +263,20 @@
                             </div>
                         </div>
                         <div class="space-y-4">
-                            <p class="keep-case text-[9px] text-slate-400 font-bold tracking-widest text-center">Critical Velocity (\(v_c\))</p>
+                            <p class="keep-case text-[9px] text-slate-400 font-bold tracking-widest text-center">Critical Velocity (\(v_{crit}\))</p>
                             <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 text-center text-sm overflow-x-auto">
-                                \( v_c = \sqrt{\frac{2 \cdot d \cdot \tau_{ult} \cdot A}{m \cdot k_Y}} \)
+                                \( v_{crit} = \sqrt{\frac{2 \cdot d \cdot \tau_{ult} \cdot A}{m \cdot k_Y}} \)
                             </div>
                         </div>
                     </div>
                     <p class="text-[9px] text-slate-400 mt-4 text-center italic">Where \(A = L_e \cdot d\) (Shear-Plane Cross-Section). \(\eta \ge 1\) is necessary, not sufficient, for severance; \(k_Y\) is bracketed, not calibrated.</p>
                 </div>
+
             </div>
         </main>
 
         <footer class="max-w-6xl mx-auto mt-12 text-center text-slate-400 text-[11px] pb-12 border-t border-slate-200 pt-8">
-            <p>© 2026 Yeboah Research Lab • Instrumented Pendulum Cutting Rig • UDCF IPCR v3.6</p>
+            <p>© 2026 The Yeboah Institute • Instrumented Pendulum Cutting Rig • UDCF IPCR v3.6.1</p>
         </footer>
     </div>
 
@@ -430,7 +432,7 @@
             const now = new Date();
             const timestamp = now.toLocaleString('en-GB');
             
-            const report = `UDCF-IPCR RESEARCH REPORT v3.6
+            const report = `UDCF-IPCR RESEARCH REPORT v3.6.1
 Timestamp: ${timestamp}
 ---------------------------------------
 Systemic Energy Recovery Factor (kY): ${data.si.ky.toFixed(3)}
@@ -456,7 +458,7 @@ The Yeboah Institute Research Ghana`;
             const url = window.URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.href = url;
-            a.download = `IPCR_v3_6_Report_${now.getTime()}.txt`;
+            a.download = `IPCR_v3_6_1_Report_${now.getTime()}.txt`;
             a.click();
             window.URL.revokeObjectURL(url);
         }
@@ -480,10 +482,10 @@ The Yeboah Institute Research Ghana`;
                     specimen.setAttribute('fill', '#ef4444');
                     card.classList.replace('bg-slate-900', 'bg-emerald-900');
                     statusBadge.innerText = data.eta >= NOISE_MARGIN ? "η ≥ 1.16: severance predicted" : "1 ≤ η < 1.16: inside input-noise margin";
-                    statusBadge.className = "text-[9px] font-bold px-2 py-1 rounded border border-emerald-400 text-emerald-400 uppercase";
+                    statusBadge.className = "text-[9px] keep-case font-bold px-2 py-1 rounded border border-emerald-400 text-emerald-400";
                 } else {
                     statusBadge.innerText = data.PiE < 1 ? "Π_E < 1: severance impossible" : "η < 1: no severance predicted";
-                    statusBadge.className = "text-[9px] font-bold px-2 py-1 rounded border border-red-400 text-red-400 uppercase";
+                    statusBadge.className = "text-[9px] keep-case font-bold px-2 py-1 rounded border border-red-400 text-red-400";
                 }
             }, (swingDuration * 1000) / 2);
 
@@ -495,7 +497,7 @@ The Yeboah Institute Research Ghana`;
                 specimen.setAttribute('fill', '#10b981');
                 card.classList.replace('bg-emerald-900', 'bg-slate-900');
                 statusBadge.innerText = "Ready";
-                statusBadge.className = "text-[9px] font-bold px-2 py-1 rounded border border-slate-600 text-slate-500 uppercase";
+                statusBadge.className = "text-[9px] keep-case font-bold px-2 py-1 rounded border border-slate-600 text-slate-500";
                 updateUI();
             }, swingDuration * 1000 + 500);
         }
