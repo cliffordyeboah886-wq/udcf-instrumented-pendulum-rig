@@ -1,10 +1,10 @@
-# UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6
+# UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6.1
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839510.svg)](https://doi.org/10.5281/zenodo.25839510)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947743.svg)](https://doi.org/10.5281/zenodo.24947743)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-<!-- After publishing v3.6 on Zenodo, replace the DOI above with the new v3.6 DOI (or with the concept DOI). -->
+<!-- After publishing v3.6.1 on Zenodo, replace the DOI above with the new v3.6.1 DOI (or with the concept DOI). -->
 
 A single-file browser calculator that mirrors the Instrumented Pendulum Cutting Rig (IPCR) used in the manuscript *"Unified Dimensionless Cutting Framework: A Reduced-Order Energy Criterion for Dynamic Material Separation and Real-Time Control"* (under submission). From the pendulum mass and the release angle it calculates the impact speed, and from the impact speed and the specimen it calculates the separation index η of the Unified Dimensionless Cutting Framework (UDCF).
 
@@ -44,11 +44,19 @@ The 0.45 J free-swing loss is an estimate. With horizontal release (90°) the im
 
 ## Running the tool
 
-Open `UDCF_instrumented_pendulum_rig_v3.6.html` in a current web browser. The first time, an internet connection is needed to load Tailwind CSS 3.4.16, MathJax 3.2.2 and the Inter and JetBrains Mono fonts from public content-delivery networks; the versions are pinned. The calculation runs locally and no data are sent anywhere.
+Open `UDCF_instrumented_pendulum_rig_v3.6.1.html` in a current web browser. The first time, an internet connection is needed to load Tailwind CSS 3.4.16, MathJax 3.2.2 and the Inter and JetBrains Mono fonts from public content-delivery networks; the versions are pinned. The calculation runs locally and no data are sent anywhere.
 
 ## Checking the tool
 
 Version 3.6 was tested in a simulated browser. The seven measured scenarios of Table 2 reproduce the tabulated η and speeds (to the 0.1° resolution of the release-angle display), and the release angles of the hold-out protocol reproduce the planned impact speeds.
+
+## Changes from v3.6
+
+- The status badge no longer upper-cases symbols (version 3.6 could show "H" for η), and the area label now reads A = Lₑ × d.
+- The critical speed is written v_crit everywhere, as in the Profiler and the manuscript (version 3.6 used v_c).
+- The pendulum drawing shows the whole tool tip at large release angles.
+- The footer names The Yeboah Institute.
+- The safety interlock, "Release pendulum" and "Export research data" now sit directly under the animation and results, so the release can be watched without scrolling.
 
 ## Changes from v3.5
 
@@ -61,8 +69,8 @@ Version 3.6 was tested in a simulated browser. The seven measured scenarios of T
 
 ## Related software
 
-- UDCF Profiler: https://doi.org/10.5281/zenodo.25796217
-- UDCF Digital Twin v4.2 PRO: https://doi.org/10.5281/zenodo.25797241
+- UDCF Profiler: https://doi.org/10.5281/zenodo.25172645
+- UDCF Digital Twin v4.1 PRO: https://doi.org/10.5281/zenodo.24885545
 
 ## Citation
 
