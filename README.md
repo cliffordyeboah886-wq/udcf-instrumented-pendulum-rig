@@ -1,6 +1,6 @@
 # UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6.1
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947743.svg)](https://doi.org/10.5281/zenodo.24947743)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25885140.svg)](https://doi.org/10.5281/zenodo.25885140)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
