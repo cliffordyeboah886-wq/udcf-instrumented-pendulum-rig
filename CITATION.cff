@@ -4,15 +4,15 @@ type: software
 title: "UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6.1"
 abstract: "Single-file browser calculator that mirrors the instrumented pendulum cutting rig of the Unified Dimensionless Cutting Framework (UDCF): impact speed from the release angle, separation index, necessary speed and critical speed."
 version: "3.6.1"
-date-released: 2027-01-01
-doi: 
+date-released: 2027-01-02
+doi: https://doi.org/10.5281/zenodo.25885140
 authors:
   - family-names: "Yeboah"
     given-names: "Clifford"
     orcid: "https://orcid.org/0009-0000-9001-2643"
     affiliation: "The Yeboah Institute, Mampong-Akuapem, Ghana"
 license: MIT
-repository-code: "https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig"
+repository-code: https://github.com/cliffordyeboah886-wq/yeboah-impact-pendulum-rig
 keywords:
   - impact mechanics
   - shear-plane cross-section
